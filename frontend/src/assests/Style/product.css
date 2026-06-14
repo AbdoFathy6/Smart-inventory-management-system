@@ -1,0 +1,47 @@
+﻿.d-flex.flex-fill {
+  min-height: 100%;
+}
+.btn-icon {
+  padding: 0.25rem 0.5rem;
+  background: transparent;
+  border: none;
+}
+.btn-icon:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+.bg-opacity-10 {
+  --bs-bg-opacity: 0.1;
+}
+@media (max-width: 768px) {
+  .table th,
+  .table td {
+    font-size: 0.875rem;
+    padding: 0.5rem;
+  }
+}
+.dropdown-menu {
+  min-width: 160px;
+}
+.d-flex.align-items-center.gap-1 {
+  gap: 0.25rem;
+}
+code {
+  font-size: 0.875em;
+}
+@media (max-width: 576px) {
+  .modal-dialog {
+    margin: 0.5rem;
+  }
+}
+.gap-2 {
+  gap: 0.5rem;
+}
+.gap-3 {
+  gap: 1rem;
+}
+.gap-4 {
+  gap: 1.5rem;
+}
+.bg-secondary-50 {
+  background-color: rgba(var(--bs-secondary-rgb), 0.5) !important;
+}

@@ -1,0 +1,92 @@
+﻿.signup-container {
+  background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+  position: relative;
+  overflow: hidden;
+}
+.signup-decor-1,
+.signup-decor-2 {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.1;
+  pointer-events: none;
+}
+.signup-decor-1 {
+  width: 400px;
+  height: 400px;
+  background: white;
+  top: -100px;
+  right: -100px;
+}
+.signup-decor-2 {
+  width: 300px;
+  height: 300px;
+  background: white;
+  bottom: -50px;
+  left: -50px;
+}
+.signup-logo-badge {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+}
+.signup-input-wrapper {
+  position: relative;
+}
+.signup-input-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+.signup-toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 10;
+}
+.signup-toggle-password:hover {
+  opacity: 0.7;
+}
+.signup-input-wrapper .form-control {
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.signup-input-wrapper .form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+.signup-container .btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.signup-container .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+.signup-container .btn-primary:active {
+  transform: translateY(0);
+}
+.signup-container .card {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.95);
+}
+@media (max-width: 768px) {
+  .signup-decor-1,
+  .signup-decor-2 {
+    display: none;
+  }
+  .signup-logo-badge {
+    width: 50px;
+    height: 50px;
+  }
+}

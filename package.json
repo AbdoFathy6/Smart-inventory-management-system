@@ -1,0 +1,14 @@
+{
+  "name": "project-edu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Warehouse & Inventory Management System - Graduation Project",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd .. && cd frontend && npm install",
+    "seed": "cd backend && npm run seed",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start",
+    "start": "start-all.bat",
+    "build": "cd frontend && npm run build"
+  }
+}
